@@ -327,7 +327,6 @@ h2 em, h1 em { font-family: var(--serif); font-weight: 400; font-style: italic; 
 .marquee-track img[src*="deloitte"] { height: 22px; }
 .marquee-track img[src*="nokia"] { height: 17px; }
 .marquee-track img[src*="amazon"] { height: 30px; }
-.marquee-track img[src*="insead"] { height: 44px; }
 .marquee-track img:hover { opacity: 1; filter: none; }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 @keyframes marquee { to { transform: translateX(calc(-50% - 36px)); } }
