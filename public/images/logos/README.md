@@ -54,6 +54,10 @@ Please download the official logos from the following sources and save them in t
 - Save as: `verisk-logo.svg` or `verisk-logo.png`
 - Format: SVG or PNG with transparent background
 
+### 7. INSEAD (`insead-logo.webp`)
+- Full logo (roundel and strapline), green, transparent background
+- Rules: https://www.insead.edu/brand-guidelines/legal-guidelines (INSEAD asks for a licence before its logo is used)
+
 ## Logo Specifications:
 - **Format**: PNG with transparent background
 - **Color**: Dark/black versions work best (will be grayscaled initially)
